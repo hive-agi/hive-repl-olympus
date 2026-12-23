@@ -1,0 +1,15 @@
+{:addon/id           "hive.repl.olympus"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-olympus.lens-brick"
+ :addon/init-fn      "addon-ctor"
+ :addon/config       {:olympus/lens-source "hive.repl"
+                      :olympus/lens-fn     "hive-repl.feed/agent-lens"
+                      :olympus/lens-id     "repl"
+                      :olympus/addon-id    "hive.repl.olympus"}
+ :addon/capabilities #{:olympus-lens :health-reporting}
+ :addon/dependencies #{"hive.olympus" "hive.repl"}
+ :addon/description  "hive-repl inside Olympus: focusing an agent shows its REPL sessions, their JVMs and its recent evals"
+ :addon/license      "MIT"
+ :addon/maturity     :experimental
+ :addon/trust-class  :foss}

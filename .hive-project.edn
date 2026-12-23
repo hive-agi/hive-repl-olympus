@@ -1,0 +1,7 @@
+{:project-id "hive-repl-olympus"
+ :parent "hive"
+ :description "hive-repl lensed into Olympus: a manifest-only hive-olympus lens brick over hive.repl's sessions and evals"
+ :language :clojure
+ :license "MIT"
+ :tags ["nrepl" "olympus" "addon" "lens"]
+ :carto {:source-roots ["resources"]}}

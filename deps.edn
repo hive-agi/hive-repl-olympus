@@ -3,7 +3,7 @@
  ;; Before hive-repl's first release, resolve the sibling checkout through the
  ;; untracked local.deps.edn.
  :deps
- {org.clojure/clojure             {:mvn/version "1.12.6"}
+ {org.clojure/clojure             {:mvn/version "1.12.8"}
   io.github.hive-agi/hive-olympus {:mvn/version "0.2.8"}
   io.github.hive-agi/hive-repl    {:mvn/version "0.1.1"}}
 

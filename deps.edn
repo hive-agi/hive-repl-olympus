@@ -8,5 +8,5 @@
   io.github.hive-agi/hive-repl    {:mvn/version "0.1.1"}}
 
  :aliases
- {:build {:deps {io.github.hive-agi/hive-build {:mvn/version "0.3.5"}}
+ {:build {:deps {io.github.hive-agi/hive-build {:mvn/version "0.3.7"}}
           :ns-default hive-build.api}}}
